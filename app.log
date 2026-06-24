@@ -1,0 +1,10 @@
+nohup: ignoring input
+   ▲ Next.js 15.5.4
+   - Local:        http://localhost:5000
+   - Network:      http://172.26.0.48:5000
+
+ ✓ Starting...
+ ✓ Ready in 908ms
+RAG_API_URL in server (at load): http://127.0.0.1:7860
+(node:540768) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
